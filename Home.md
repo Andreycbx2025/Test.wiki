@@ -1,5 +1,5 @@
-Welcome to the Test wiki
+Welcome to the Test wi
+https://my.mts-link.ru/j/111149603/8066163413
 
-
-
-https://telemost.yandex.ru/j/92107482797069
+Коллеги, привет!
+Готовим митап по ИИ,
