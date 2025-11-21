@@ -1,5 +1,5 @@
 Welcome to the Test wi
-https://my.mts-link.ru/j/111149603/8066163413
 
+https://telemost.yandex.ru/j/50622504729628
 Коллеги, привет!
 Готовим митап по ИИ,
