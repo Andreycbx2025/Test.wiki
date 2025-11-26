@@ -1,8 +1,1 @@
-Welcome to the Test wi
-
-подтвердите свое [участие.
-https://my.mts-link.ru/j/111149603/8375231940
-________________](https://telemost.yandex.ru/j/84374728594672)
-Коллеги, привет!
-Коллеги, привет!
-Готовим митап по ИИ,
+https://telemost.yandex.ru/j/84374728594672
