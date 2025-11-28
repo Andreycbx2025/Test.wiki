@@ -2,6 +2,7 @@
 
  
 
-Ссылка для подключения https://my.mts-link.ru/j/56004351/8389065125
+https://telemost.yandex.ru/j/67186801063305
+
 
  
