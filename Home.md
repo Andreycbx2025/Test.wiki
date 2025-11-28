@@ -1,8 +1,7 @@
 привет!
 
  
-
-https://telemost.yandex.ru/j/67186801063305
+https://my.mts-link.ru/j/111149603/8343183111
 
 
  
