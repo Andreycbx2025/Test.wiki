@@ -1,3 +1,3 @@
 привет!
 
- https://my.mts-link.ru/j/AcademySL/9534061729
+https://telemost.yandex.ru/j/81069609232620
