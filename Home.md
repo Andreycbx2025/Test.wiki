@@ -1,2 +1,2 @@
 привет
-https://telemost.yandex.ru/j/91175562109102
+https://telemost.yandex.ru/j/47373273110030
