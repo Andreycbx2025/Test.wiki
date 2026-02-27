@@ -1,1 +1,1 @@
-https://telemost.yandex.ru/j/72125944075125
+https://telemost.yandex.ru/j/01302471345716
