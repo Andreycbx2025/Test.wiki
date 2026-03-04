@@ -1,1 +1,1 @@
-Андрей, привет,вот для первого урока ссылка,https://forms.yandex.ru/u/69a691c2eb6146abdcd99dc6
+https://telemost.yandex.ru/j/71202449910350
